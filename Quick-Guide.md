@@ -3,10 +3,10 @@ If so check out the Full Guide (Added Soon) **OR**
 the [video tutorial by Marvin1099](https://youtu.be/5UlVCZvIl1E)
 1. `Python venv` and `TK` needs to be installed.
 2. Also Search for and install `ProtonUp-QT` in the store.
-3. Download  The latest proton
+3. Download the latest `GE-Proton` in `ProtonUp-QT`
 4. Restart Steam/SteamOS
 5. Run `git clone https://github.com/DaniAsh551/wemod-launcher.git`
-5. In the WeMod chosen game open the steam game settings  
+5. In the WeMod chosen game, open the steam game settings  
    and in the `Compatibility` tab change the proton version to the downloaded one.
 6. Also add the command `/home/$USER/wemod-launcher/wemod %command%`,  
    in the steam game settings and adding it under `Launch Options`
