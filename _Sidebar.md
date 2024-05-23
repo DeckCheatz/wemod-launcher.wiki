@@ -7,3 +7,5 @@
     * [[Auto Close Update]]
     * [[Venv Update]]
     * [[Prefix Download Update]]
+    * [[Account Sync Update]]
+    * [[Game Copy Update]]
