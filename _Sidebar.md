@@ -4,4 +4,5 @@
     * [[Full Guide]]   
 * [[Features]]
     * [[Config Update]]
-    + [[Auto Close Update]]
+    * [[Auto Close Update]]
+    * [[Venv Update]]
