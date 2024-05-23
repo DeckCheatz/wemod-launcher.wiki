@@ -7,6 +7,7 @@
   * [[Tutorials]]
     * [[Quick Guide]]
     * [[Full Guide]]   
+    * [[Using the Config | Config Update]]
   * [[Features]]
     * [[Config Update]]
     * [[Auto Close Update]]
