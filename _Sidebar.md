@@ -3,3 +3,4 @@
     * [[Quick Guide]]
     * [[Full Guide]]   
 * [[Features]]
+    * [[Config Update]]
