@@ -1,6 +1,4 @@
 * [[Home]]
-***
-* Tutorials
+* [[Tutorials]]
     * [[Quick Guide]]
-    * [[Full Guide]]
-    
+    * [[Full Guide]]   
