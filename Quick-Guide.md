@@ -1,5 +1,5 @@
 This guide only includes the most relevant info and might not be enough to run WeMod,  
-If so check out the Full Guide (Added Soon) **OR**   
+If so check out the [[Full Guide]] **OR**   
 the [video tutorial by Marvin1099](https://youtu.be/5UlVCZvIl1E)
 1. `Python venv` and `TK` needs to be installed.
 2. Also Search for and install `ProtonUp-QT` in the store.
