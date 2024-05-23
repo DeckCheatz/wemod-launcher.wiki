@@ -1,4 +1,3 @@
-# Quick Guide
 This guide only includes the most relevant info and might not be enough to run WeMod,  
 Check out the Full Guide (Added Soon) **OR**   
 the [video tutorial by marvin1099](https://youtu.be/5UlVCZvIl1E)
