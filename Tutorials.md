@@ -3,3 +3,4 @@ Check out the sidebar, to select a page.
 Or jump to:
 * [[Quick Guide]]
 * [[Full Guide]]  
+* [[Using the Config | Config Update]]
