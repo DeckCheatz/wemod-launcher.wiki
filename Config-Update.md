@@ -12,8 +12,8 @@ In the file `wemod.conf` you can add the following under `[Settings]`
   to get prefix downloads from eg. wemod-launcher
 - Use WeModLog=$LOG_PATH to set the wemod log file path eg. wemod.log
 - Use PackagePrefix=int to set on how many script starts to package the prefix zip.  
-  This can also be set to: -1 : This means always package the zip,  
-  0 : This means never package the zip, numbers smaller than -1 are the same as 0.
+  This can also be set to: true : This means always package the zip,  
+  less then 1 or any string that is not true : This means never package the zip.
 
 Keep in mind if you use this you don't want to use the environment variable equivalent  
 eg. remove WEMOD_LOG=$LOG_PATH in front of the steam command if you want to use WeModLog=$LOG_PATH in the config,  
