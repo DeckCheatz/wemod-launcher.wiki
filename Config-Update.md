@@ -1,3 +1,4 @@
+## Version 1.001
 ### Config usage
 In this update a config file was added.  
 This file i being managed automatically.  
@@ -15,6 +16,6 @@ Keep in mind if you use this you don't want to use the environment variable equi
 eg. WEMOD_LOG=$LOG_PATH in front of the steam command,  
 SteamCompatDataPath is exluded from this, since it has to be set manually.
 
-### This is version 1.001 
+### The Version sting is new
 This update includes a name and version sting in the config file,  
 therefore this is the fist release with a version.
