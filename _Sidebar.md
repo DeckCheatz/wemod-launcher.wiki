@@ -3,7 +3,7 @@
     * [[Disclaimer]]
     * [[Support]]
     * [[Suggestions]]
-    * [[Credits]]
+    * [[Credits and Addional]]
   * [[Tutorials]]
     * [[Quick Guide]]
     * [[Full Guide]]   
