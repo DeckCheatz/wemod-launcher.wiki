@@ -1,6 +1,6 @@
-This guide only includes the most relevant info and might not be enough to run WeMod,  
-If so check out the [[Full Guide]] **OR**   
-the [video tutorial by Marvin1099](https://youtu.be/5UlVCZvIl1E)
+<div><img src="https://cdn.discordapp.com/emojis/1049837871772729354.gif?size=20&quality=lossless" alt="Alert"/>&nbsp;<b> This guide only includes the most relevant info and might not be enough to run WeMod,</b>
+<div> &nbsp; &nbsp; &nbsp; &nbsp; If so check out the <a href="../Full-Guide">Full Guide</a> <b>OR</b> the <a href="https://youtu.be/5UlVCZvIl1E">video tutorial by Marvin1099</a>
+  
 1. `Python venv` and `TK` needs to be installed.
 2. Also Search for and install `ProtonUp-QT` in the store.
 3. Download the latest `GE-Proton` in `ProtonUp-QT`
@@ -9,11 +9,13 @@ the [video tutorial by Marvin1099](https://youtu.be/5UlVCZvIl1E)
 5. In the WeMod chosen game, open the steam game settings  
    and in the `Compatibility` tab change the proton version to the downloaded one.
 6. Also add the command `/home/$USER/wemod-launcher/wemod %command%`,  
-   in the steam game settings and adding it under `Launch Options`
+   in the steam game settings under `Launch Options`
 7. Start the game
-8. Select no to copy prefix if asked
+8. Select no to copy prefix if asked (If it says it `might work`)  
+   If it says it 'likely works' go to 10.
 9. Select download
 10. Select Yes/Ok until no more windows appear
 11. WeMod will start with the game
 12. Login and click play in WeMod for chosen game   
 13. Set Mods and Switch to game
+</div>
