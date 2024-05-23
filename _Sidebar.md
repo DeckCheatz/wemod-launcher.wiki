@@ -4,3 +4,4 @@
     * [[Full Guide]]   
 * [[Features]]
     * [[Config Update]]
+    + [[Auto Close Update]]
