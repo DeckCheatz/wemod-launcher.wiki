@@ -2,3 +2,4 @@
 * [[Tutorials]]
     * [[Quick Guide]]
     * [[Full Guide]]   
+* [[Features]]
