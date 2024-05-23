@@ -12,7 +12,7 @@
    in the steam game settings under `Launch Options`
 7. Start the game
 8. Select no to copy prefix if asked (If it says it `might work`)  
-   If it says it 'likely works' go to 10.
+   If it says it `likely works` go to 10.
 9. Select download
 10. Select Yes/Ok until no more windows appear
 11. WeMod will start with the game
