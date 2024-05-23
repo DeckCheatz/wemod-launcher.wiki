@@ -5,7 +5,7 @@
 2. Also Search for and install `ProtonUp-QT` in the store.
 3. Download the latest `GE-Proton` in `ProtonUp-QT`
 4. Restart Steam/SteamOS
-5. Run `git clone https://github.com/DaniAsh551/wemod-launcher.git`
+5. Run `git clone https://github.com/DaniAsh551/wemod-launcher.git` in the Konsole/Terminal
 5. In the WeMod chosen game, open the steam game settings  
    and in the `Compatibility` tab change the proton version to the downloaded one.
 6. Also add the command `/home/$USER/wemod-launcher/wemod %command%`,  
