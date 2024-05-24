@@ -78,12 +78,12 @@
 2.  Click on the gear icon and select "Properties".
 3.  Go to the Compatibility tab.
 4.  Enable "Force the use of a specific Steam Play compatibility tool".
-5.  Choose "GE-Proton9" _(restart Steam if not listed)_.
-    **NOTE:** GE-Proton9.x is also fine (x can be any number)
-7.  Under Launch Options, paste: `/home/$USER/wemod-launcher/wemod %command%`.  
+5.  Choose "GE-Proton9" _(restart Steam if not listed)_.  
+    **NOTE:** GE-Proton9.x is also fine (x can be any number)  
+6.  Under Launch Options, paste: `/home/$USER/wemod-launcher/wemod %command%`.  
     **NOTE** $USER will need to be replaced with your username.  
     On SteamOS, this will be: `/home/deck/wemod-launcher/wemod %command%`  
-9.  Launch the game and exit after you reach the game's Main Menu.
+7.  Launch the game and exit after you reach the game's Main Menu.
 
 
 ****
