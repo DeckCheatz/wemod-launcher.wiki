@@ -81,7 +81,7 @@
 5.  Choose "GE-Proton9" _(restart Steam if not listed)_.
     **NOTE:** GE-Proton9.x is also fine (x can be any number)
 7.  Under Launch Options, paste: `/home/$USER/wemod-launcher/wemod %command%`.  
-    **NOTE** $USER will need to be replaced with your username.
+    **NOTE** $USER will need to be replaced with your username.  
     On SteamOS, this will be: `/home/deck/wemod-launcher/wemod %command%`  
 9.  Launch the game and exit after you reach the game's Main Menu.
 
