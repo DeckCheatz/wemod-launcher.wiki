@@ -68,9 +68,9 @@
       1.  Open Protontricks and note the "Game ID" next to the game.
       2.  Open Dolphin file manager and enable "Show Hidden Files".
       3.   Navigate to the ".steam" directory (on the drive where you installed your game):  
-          `‘home/$USER/.steam/steam/steamapps/compatdata/GameID’`  
+          `home/$USER/.steam/steam/steamapps/compatdata/GameID`  
           **NOTE:** $USER will need to be replaced with your username.  
-          On SteamOS, this will be `‘home/deck/.steam/steam/steamapps/compatdata/GameID’`  
+          On SteamOS, this will be `home/deck/.steam/steam/steamapps/compatdata/GameID`  
       5.  Delete the folder with the corresponding Game ID.
 
 ****
