@@ -55,11 +55,11 @@
 <h3><img src="https://cdn.discordapp.com/emojis/1113579886439833690.webp?size=20&quality=lossless" alt="Heart"/>&nbsp;Step 3: Installing WeMod Launcher</h3>
 
 1.  Open Konsole/Terminal and run: `git clone https://github.com/DaniAsh551/wemod-launcher.git`  
-    **NOTE** make sure you do **NOT** run this with sudo or as root,  
+    **NOTE:** Make sure you do **NOT** run this with sudo or as root,  
     so your user has full access to the WeMod Launcher files.  
 2.  In Dolphin/File Browser, navigate to your home at `/home/$USER`  
     to find the **wemod-launcher** folder and make sure it's there.  
-    **NOTE** `$USER` will need to be replaced with your username.  
+    **NOTE:** `$USER` will need to be replaced with your username.  
     On SteamOS, this will be `/home/deck`.  
     <div><img src="https://cdn.discordapp.com/emojis/1049837871772729354.webp?size=20&quality=lossless" alt="Alert"/>&nbsp;<b>Meta Step:</b> Deleting Game Prefix (If Needed)</div> 
     
@@ -69,7 +69,7 @@
       2.  Open Dolphin file manager and enable "Show Hidden Files".
       3.   Navigate to the ".steam" directory (on the drive where you installed your game):  
           `‘home/$USER/.steam/steam/steamapps/compatdata/GameID’`  
-          **NOTE** $USER will need to be replaced with your username.  
+          **NOTE:** $USER will need to be replaced with your username.  
           On SteamOS, this will be `‘home/deck/.steam/steam/steamapps/compatdata/GameID’`  
       5.  Delete the folder with the corresponding Game ID.
 
@@ -83,7 +83,7 @@
 5.  Choose "GE-Proton9" _(restart Steam if not listed)_.  
     **NOTE:** GE-Proton9.x is also fine (x can be any number)  
 6.  Under Launch Options, paste: `/home/$USER/wemod-launcher/wemod %command%`.  
-    **NOTE** $USER will need to be replaced with your username.  
+    **NOTE:** $USER will need to be replaced with your username.  
     On SteamOS, this will be: `/home/deck/wemod-launcher/wemod %command%`  
 7.  Launch the game and exit after you reach the game's Main Menu.
 
