@@ -15,9 +15,10 @@
    If it says it `likely works` go to 11.
 10. Select download
 11. Select Yes/Ok until no more windows appear
-13. WeMod will start with the game
-14. Login and click play in WeMod for chosen game   
-13. Set Mods and Switch to game
+12. WeMod will start with the game
+13. Login and click play in WeMod for chosen game   
+14. Set Mods and Switch to game or close the WeMod window,  
+    it will keep running in the background
 </div>
 
 **Optionally** check out how to edit the new [Config File](https://github.com/DaniAsh551/wemod-launcher/wiki/Config-Update)
