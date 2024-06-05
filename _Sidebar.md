@@ -9,7 +9,7 @@
     * [[Full Guide]]   
     * [[Using the Config | Config Update]]
   * [[Features]]
-    + [[Cleanup Update]]
+    + [[Cleanup Update | The Cleanup Update]]
     * [[Config Update]]
     * [[Auto Close Update]]
     * [[Venv Update]]
