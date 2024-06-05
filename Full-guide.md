@@ -55,10 +55,9 @@
 ****
 <h3><img src="https://cdn.discordapp.com/emojis/1113579886439833690.webp?size=20&quality=lossless" alt="Heart"/>&nbsp;Step 3: Installing WeMod Launcher</h3>
 
-1.  Open Konsole/Terminal and run:  
-    `git clone https://github.com/DaniAsh551/wemod-launcher.git`  
-    Make sure you're terminal is running as user.  
-    So `echo $USER` should **NOT** output `root`, then run:  
+1.  Open Konsole/Terminal and make sure you are running as user.  
+    So `echo $USER` should **NOT** output `root`, then run:   
+    `git clone https://github.com/DaniAsh551/wemod-launcher.git`   
     `sudo chown -R $USER /home/$USER/wemod-launcher`  
     `sudo chmod -R 777 /home/$USER/wemod-launcher`
 2.  In Dolphin/File Browser, navigate to your home at `/home/$USER`  
