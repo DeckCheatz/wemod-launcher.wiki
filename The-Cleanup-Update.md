@@ -1,5 +1,5 @@
-# The cleanup update
-up to version 1.036 includes the recent efforts  
+### from version 1.005 to 1.036
+is including the recent efforts  
 to fix most bugs and make the WeMod Launcher more stable. 
  
 There are some thins that have happened in this update:
