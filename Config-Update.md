@@ -1,4 +1,4 @@
-## Version 1.001 and above
+## Version 1.001 to 1.005
 ### Config usage
 In this update a config file was added.  
 This file i being managed automatically.  
