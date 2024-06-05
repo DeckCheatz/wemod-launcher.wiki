@@ -121,7 +121,8 @@
     But if your game gets detected, you can skip the following steps.  
 4.  Click the arrow next to install.
 5.  Navigate to the drive where you installed your game.  
-    Most of the time it's at `/home/$USER/steam/steamapps/common`.
+    Most of the time it's at:  
+    `/home/$USER/steam/steamapps/common`.  
     **NOTE:** $USER will need to be replaced with your username.  
     On SteamOS, this will be:  
     `/home/deck/steam/steamapps/common`.  
