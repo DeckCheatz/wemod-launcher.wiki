@@ -10,7 +10,7 @@
   * [[Launcher Tutorials]] 
     * [[Using the Config | Config Update]]
   * [[Features]]
-    * [[Changelog]]
+    * [[Short list of all changes | Changes]]
     * [[Cleanup Update | The Cleanup Update]]
     * [[Config Update]]
     * [[Auto Close Update]]
