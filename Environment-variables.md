@@ -12,5 +12,5 @@ in that case you can use the following:
 ### Example
 If you are using Environment variables your `Launch Options` may look like this:
 ```
-PACKAGEPREFIX=false FORCE_UPDATE_WEMOD=1 REPO_STRING=DaniAsh551/wemod-launcher /home/$USER/wemod-launcher/wemod %command%
+PACKAGEPREFIX=false FORCE_UPDATE_WEMOD=1 /home/$USER/wemod-launcher/wemod %command%
 ```
