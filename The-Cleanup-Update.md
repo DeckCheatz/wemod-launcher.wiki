@@ -1,4 +1,4 @@
-### from version 1.005 to 1.041
+### from version 1.005 to 1.042
 is including the recent efforts  
 to fix most bugs and make the WeMod Launcher more stable. 
  
