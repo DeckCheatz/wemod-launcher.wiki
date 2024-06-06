@@ -51,7 +51,7 @@
     **NOTE:** At the time of writing this, any `GE-Proton9` version will work,  
     but versions above 9 are untested, so maybe stick with any version 9
     **NOTE:** After some testing it seams `Proton` also works  
-    So you can try to run the Launcher with `Proton` and without `GE-Proton`
+    So you can try to run the launcher with `Proton` and without `GE-Proton`
 4.  Restart the Steam Deck _(or Steam if you are not on Steam OS)_.
 
 ****
