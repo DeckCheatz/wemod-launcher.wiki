@@ -3,6 +3,6 @@
   * [[Info]]
   * [[Setup Tutorials]]
   * [[Launcher Tutorials]]
-  * [[Changelog | Changes]]
   * [[Features]]
+  * [[Changelog | Changes]]
 ### For more pages use the sidebar
