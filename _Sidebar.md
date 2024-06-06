@@ -3,6 +3,7 @@
     * [[Disclaimer]]
     * [[Support]]
     * [[Suggestions]]
+    * [[Potential Features]]
     * [[Credits and Additional]]
   * [[Setup Tutorials]]
     * [[Quick Guide]]
