@@ -1,6 +1,7 @@
 # Jump to
 * [[Home]]
   * [[Info]]
-  * [[Tutorials]]
+  * [[Setup Tutorials]]
+  * [[Launcher Tutorial]]
   * [[Features]]
 # For more pages use the sidebar
