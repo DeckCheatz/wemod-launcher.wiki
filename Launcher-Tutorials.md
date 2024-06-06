@@ -1,3 +1,4 @@
 These are tutorials on using the special launcher features  
 Jump to:  
-* [[Config Update]]  
+* [[Edit the Config | Config Update]]  
+* [[Using Environment variables | Environment variables]]
