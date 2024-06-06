@@ -10,7 +10,6 @@
     * [[Full Guide]]  
   * [[Launcher Tutorials]] 
     * [[Using the Config | Config Update]]
-  * [[Changelog | Changes]]
   * [[Features]]
     * [[Cleanup Update | The Cleanup Update]]
     * [[Config Update]]
@@ -19,3 +18,4 @@
     * [[Prefix Download Update]]
     * [[Account Sync Update]]
     * [[Game Copy Update]]
+  * [[Changelog | Changes]]
