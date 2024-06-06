@@ -12,7 +12,6 @@
   * [[Features]]
     * [[Changelog]]
     * [[Cleanup Update | The Cleanup Update]]
-    * [[Changes]]
     * [[Config Update]]
     * [[Auto Close Update]]
     * [[Venv Update]]
