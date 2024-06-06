@@ -1,9 +1,12 @@
+## Quick Guide
 <div><img src="https://cdn.discordapp.com/emojis/1049837871772729354.gif?size=20&quality=lossless" alt="Alert"/>&nbsp;<b> This guide only includes the most relevant info and might not be enough to run WeMod,</b>
-<div> &nbsp; &nbsp; &nbsp; &nbsp; If so check out the <a href="../Full-Guide">Full Guide</a> <b>OR</b> the <a href="https://youtu.be/5UlVCZvIl1E">video tutorial by Marvin1099</a>
+<div> &nbsp; &nbsp; &nbsp; &nbsp; if so check out the <a href="../Full-Guide">Full Guide</a> <b>OR</b> the <a href="https://youtu.be/5UlVCZvIl1E">video tutorial by Marvin1099</a>
   
 1. First `Python venv` and `TK` need to be installed.
 2. Also Search for and install `ProtonUp-QT` in the store.
-3. Download the latest `GE-Proton` in `ProtonUp-QT`
+3. Download the latest `GE-Proton` in `ProtonUp-QT`  
+   **NOTE:** After some testing it seams `Proton` also works  
+   So you can try to run the launcher with `Proton` and without `GE-Proton`
 4. Restart Steam/SteamOS
 5. Run `git clone https://github.com/DaniAsh551/wemod-launcher.git` in the Konsole/Terminal
 6. In the WeMod chosen game, open the steam game settings  
@@ -21,4 +24,4 @@
     it will keep running in the background
 </div>
 
-**Optionally** check out how to edit the new [Config File](https://github.com/DaniAsh551/wemod-launcher/wiki/Config-Update)
+**Optionally:** Check out tutorials on how to use specific [WeMod Laucher features](../Launcher-Tutorials)
