@@ -19,6 +19,18 @@ Keep in mind if you use this you don't want to use the environment variable equi
 eg. remove WEMOD_LOG=$LOG_PATH in front of the steam command if you want to use WeModLog=$LOG_PATH in the config,  
 SteamCompatDataPath is exluded from this, since it has to be set manually.
 
+An example of the config might look like this:
+```
+[Settings]
+ScriptName = wemod-laucher
+Version = 1.005
+VirtualEnvironment = wemod_venv
+RepoUser = DaniAsh551
+RepoName = wemod-launcher
+WeModLog = wemod.log
+PackagePrefix = false
+```
+
 ### The Version sting is new
 This update includes a name and version sting in the config file,  
 therefore this is the fist release with a version.
