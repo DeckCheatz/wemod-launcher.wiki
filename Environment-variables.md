@@ -8,3 +8,9 @@ in that case you can use the following:
 - `PACKAGEPREFIX=true` to make a zip of your active prefix
 - `WEMOD_LOG=wemod.log` sets the WeMod log path  
   to use set `wemod.log` to the desired path
+
+### Example
+If you are using Environment variables your `Launch Options` may look like this:
+```
+PACKAGEPREFIX=false FORCE_UPDATE_WEMOD=1 REPO_STRING=DaniAsh551/wemod-launcher /home/$USER/wemod-launcher/wemod %command%
+```
