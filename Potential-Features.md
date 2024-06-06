@@ -1,16 +1,5 @@
 ## Planned and Potential Features for WeMod Launcher
 
-### Add some important info on the launcher
-- Add the info that Proton also works as well as GE-Proton
-  - Add on wiki and potentially on readme 
-  - **Status:** Planed next / Working on it
-- Move changelog to wiki
-  - **Status:** Planed next / Working on it
-- Change the optional config like on readme to tutorial link
-  - **Status:** Planed
-- Add wiki page fro environment variables 
-  - **Status:** Planed
-
 ### Environment Variable and Path Handling 
 - **Get Proton Command Location by Environment Variable**
   - **Reason:** This is a better way to get game start point in the arguments
