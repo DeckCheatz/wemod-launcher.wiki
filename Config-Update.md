@@ -30,6 +30,8 @@ RepoName = wemod-launcher
 WeModLog = wemod.log
 PackagePrefix = false
 ```
+Keep in mind the the version is going to be your version,  
+you don't have to set that since it gets set by itself.
 
 ### The Version sting is new
 This update includes a name and version sting in the config file,  
