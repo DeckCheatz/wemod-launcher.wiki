@@ -31,6 +31,6 @@
   - Implement functionality to handle ZIP and unzip operations directly within Python.
   - **Status**: Maybe work on this if I'm somehow interested
 
-- **Separate Virtual Environment (venv) Function**
+- **Separate Virtual Environment Function**
   - Develop a separate venv function, potentially within `setup.py`, to manage virtual environments.
   - **Status**: Maybe work on this if I'm somehow interested
