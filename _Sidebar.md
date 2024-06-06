@@ -10,6 +10,7 @@
     * [[Full Guide]]  
   * [[Launcher Tutorials]] 
     * [[Using the Config | Config Update]]
+    * [[Using Environment variables | Environment variables]]
   * [[Features]]
     * [[Cleanup Update | The Cleanup Update]]
     * [[Config Update]]
