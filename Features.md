@@ -1,6 +1,8 @@
 The on the sidebar you can see the features that are in the wemod-laucher,  
 included are also explanations on new features and similar.  
 Jump to:
+* [[Short list of all changes - Changelog | Changes]]
+* [[Fixing many bugs - Cleanup Update | The-Cleanup-Update ]]
 * [[Added simple config file - Config Update | Config Update]]
 * [[WeMod now closes when the game closes - Auto Close Update | Auto Close Update]]
 * [[Make python use a virtual environment - Venv Update | Venv Update]]
