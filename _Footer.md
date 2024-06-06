@@ -2,6 +2,6 @@
 * [[Home]]
   * [[Info]]
   * [[Setup Tutorials]]
-  * [[Launcher Tutorial]]
+  * [[Launcher Tutorials]]
   * [[Features]]
 # For more pages use the sidebar
