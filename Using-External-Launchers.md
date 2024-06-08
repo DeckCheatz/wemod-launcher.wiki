@@ -1,4 +1,4 @@
-To show you how to use External Launchers here is a Lutris example,  
+To show you how to use External Launchers, here is a Lutris example,  
 fist start the wine game you like to use and close it,  
 right after you will also have to open the game settings of the wine game.  
 Then you have to add `/home/$USER/wemod-launcher/wemod`,  
