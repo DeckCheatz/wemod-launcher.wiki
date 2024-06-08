@@ -8,6 +8,8 @@ in that case you can use the following:
 - `PACKAGEPREFIX=true` to make a zip of your active prefix
 - `WEMOD_LOG=wemod.log` sets the WeMod log path  
   to use set `wemod.log` to the desired path
+- 'WINE_PREFIX_PATH=$PPath' to set the path of the wineprefix  
+  if you are using a extenal runner (like GE-Wine on Lutris) 
 
 ### Example
 If you are using Environment variables your `Launch Options` may look like this:
