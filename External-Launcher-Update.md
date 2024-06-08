@@ -1,7 +1,7 @@
 This update adds in support for external lauchers.  
 You can now use the WeMod Laucher with games outside of steam.  
 Here is a Lutris example,  
-fist start the wine game you like to use and close it,
+fist start the wine game you like to use and close it,  
 right after you will also have to open the game settings of the wine game.  
 Then you have to add `/home/$USER/wemod-launcher/wemod`,  
 under `System Options` in the field 'Command Prefix'.  
@@ -12,3 +12,5 @@ Lastly create a file named `version` in that wineprefix folder,
 that includes the wine version that you are using.  
 For example if you use `Ge-Wine8.26` then that is exactly what you add to the file named `version`  
 Then just click play.
+
+You can also check out [[Using External Launchers]] to get the newest info on how to use external lauchers
