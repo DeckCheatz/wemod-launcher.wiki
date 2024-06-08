@@ -9,7 +9,7 @@
     * [[Quick Guide]]
     * [[Full Guide]]  
   * [[Launcher Tutorials]] 
-    * [[Using the Config | Config Usage]]
+    * [[Edit the Config | Config Usage]]
     * [[Using Environment Variables | Environment Variables]]
     * [[Using External Launchers]]
   * [[Features]]
