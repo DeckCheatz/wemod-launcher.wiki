@@ -25,7 +25,7 @@ An example of the config might look like this:
 ```
 [Settings]
 ScriptName = wemod-laucher
-Version = 1.005
+Version = 1.047
 VirtualEnvironment = wemod_venv
 RepoUser = DaniAsh551
 RepoName = wemod-launcher
