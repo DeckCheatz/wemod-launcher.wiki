@@ -10,7 +10,7 @@
     * [[Full Guide]]  
   * [[Launcher Tutorials]] 
     * [[Using the Config | Config Usage]]
-    * [[Using Environment variables | Environment variables]]
+    * [[Using Environment Variables | Environment Variables]]
   * [[Features]]
     * [[Big Fix Update | The Big Fix Update]]
     * [[Config Update]]
