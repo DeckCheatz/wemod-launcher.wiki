@@ -1,4 +1,5 @@
 ![image](https://github.com/DaniAsh551/wemod-launcher/assets/90400991/dbb4bfce-2f29-45c1-a71b-2adfa8bf370e)
+- 8/6/2024 **|** Add external Laucher support (Like with GE-Wine on Lutris)
 - 6/6/2024 **|** Fixing many bugs and improving some code
 - 22/5/2024 **|** A config was added to set/see repo user, repo name, venv path, log path,  
   a overwrite for the steam compat path, script name and script version.
