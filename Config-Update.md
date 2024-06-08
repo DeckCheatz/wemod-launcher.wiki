@@ -18,6 +18,7 @@ Keep in mind if you use this you don't want to use the environment variable equi
 eg. remove WEMOD_LOG=$LOG_PATH in front of the steam command if you want to use WeModLog=$LOG_PATH in the config,  
 SteamCompatDataPath is exluded from this, since it has to be set manually.
 
+For info on environment variables, that can be set check out [[Environment Variables]]
 To learn how to use all the options of the config check out [[Config Usage]]
 
 ### The Version sting is new
