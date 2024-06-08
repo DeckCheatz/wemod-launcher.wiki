@@ -1,5 +1,4 @@
 ## Version 1.001 to 1.005
-### Config usage
 In this update a config file was added.  
 This file i being managed automatically.  
 Editing this file is **OPTIONAL**.  
@@ -18,6 +17,8 @@ In the file `wemod.conf` you can add the following under `[Settings]`
 Keep in mind if you use this you don't want to use the environment variable equivalent  
 eg. remove WEMOD_LOG=$LOG_PATH in front of the steam command if you want to use WeModLog=$LOG_PATH in the config,  
 SteamCompatDataPath is exluded from this, since it has to be set manually.
+
+To learn how to use all the options of the config check out [[Config Usage]]
 
 ### The Version sting is new
 This update includes a name and version sting in the config file,  
