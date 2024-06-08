@@ -1,3 +1,5 @@
+### Version 1.043 -1.048
+
 This update adds in support for external lauchers.  
 You can now use the WeMod Laucher with games outside of steam.  
 Here is a Lutris example,  
