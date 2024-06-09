@@ -1,4 +1,4 @@
-### Version 1.043 -1.048
+### Version 1.043 - now
 
 This update adds in support for external lauchers.  
 You can now use the WeMod Laucher with games outside of steam.  
