@@ -60,9 +60,8 @@
 1.  Open Konsole/Terminal and make sure you are running as user.  
     So `echo $USER` should **NOT** output `root`, then run:   
     `git clone https://github.com/DaniAsh551/wemod-launcher.git`  
-    The following commands may also be need to be run:  
-    `sudo chown -R $USER /home/$USER/wemod-launcher`  
-    `sudo chmod -R 777 /home/$USER/wemod-launcher`
+    The following command may also be need to be run:  
+    `sudo chmod -R ug+x /home/$USER/wemod-launcher`  
 2.  In Dolphin/File Browser, navigate to your home at `/home/$USER`  
     to find the `wemod-launcher` folder and make sure it's there.  
     **NOTE:** `$USER` will need to be replaced with your username.  
