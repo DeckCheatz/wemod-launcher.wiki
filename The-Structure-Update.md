@@ -9,4 +9,5 @@ For example
 In addition we have:
 - ZIP and Unzip directly in Python
 - A separate Virtual Environment Function 
+- Games run by an external launcher now use `wineserver --wait` to detect when the game closed. 
 - As mentioned a restructuring of the Code by separating some of the functions in their own files
