@@ -1,6 +1,7 @@
 The on the sidebar you can see the features that are in the wemod-laucher,  
 included are also explanations on new features and similar.  
 Jump to:
+* [[Moving functions into their own file - The Structure Update | The Structure Update]]
 * [[Fixing many bugs - The Big Fix Update | The Big Fix Update ]]
 * [[Added simple config file - Config Update | Config Update]]
 * [[WeMod now closes when the game closes - Auto Close Update | Auto Close Update]]
