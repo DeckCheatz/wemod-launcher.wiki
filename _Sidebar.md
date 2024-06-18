@@ -13,6 +13,7 @@
     * [[Using Environment Variables | Environment Variables]]
     * [[Using External Launchers]]
   * [[Features]]
+    * [[The Structure Update]]
     * [[External Launcher Update]]
     * [[The Big Fix Update]]
     * [[Config Update]]
