@@ -12,7 +12,8 @@ in that case you can use the following:
   if you are using a extenal runner (like GE-Wine on Lutris) 
 - `SCANFOLDER=$PrefixFolder` to change the folder to look for the prefixes in (Like `/home/$USER/games`).  
   Keep in mind this folder is expected to have many prefixes so don't use a prefix folder but the parent folder.  
-  For example `/home/$USER/games/planet-crafter/pfx/drive-c/` is 3 folders to deep, you want to use `/home/$USER/games` instead.
+  For example `/home/$USER/games/planet-crafter/pfx/drive-c/` is 3 folders to deep,  
+  you want to use `/home/$USER/games` instead.
 
 ### Example
 If you are using Environment variables your `Launch Options` may look like this:
