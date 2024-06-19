@@ -6,3 +6,4 @@ under `System Options` in the field `Command Prefix`.
 Then just click play.  
 When using a non proton runner a version string will be asked of you when running the wemod-laucher.  
 For example if you use `Ge-Wine8.26` then that is exactly what you type into the box.  
+After this you can continue from the Quick Guide step 10.
