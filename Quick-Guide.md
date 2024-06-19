@@ -25,4 +25,13 @@
     it will keep running in the background
 </div>
 
+To update the wemod-launcher run the following
+```
+cd home/$USER/wemod-launcher
+git reset --hard origin
+git pull
+sudo chmod -R ug+x .
+```
+
+
 **Optionally:** Check out tutorials on how to use specific [WeMod Laucher features](../Launcher-Tutorials)
