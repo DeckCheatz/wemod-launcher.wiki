@@ -34,4 +34,6 @@ sudo chmod -R ug+x .
 ```
 
 
-**Optionally:** Check out tutorials on how to use specific [WeMod Laucher features](../Launcher-Tutorials)
+Optionally: Check out tutorials on how to use specific [WeMod Laucher features](../Launcher-Tutorials)  
+Like: Check how to [Use External Launchers](../Using-External-Launchers) (Use The WeMod Launcher outside of Steam)  
+OR: Check out how to [Edit The Config](../Config-Usage)
