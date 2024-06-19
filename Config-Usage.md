@@ -13,6 +13,10 @@ In the file `wemod.conf` you can add the following under `[Settings]`
   This can also be set to: true : This means always package the zip,  
   less then 1 or any string that is not true : This means never package the zip.
 - Use WinePrefixPath=$WPath to set the wine path if using a external runner (Like GE-Wine in Lutris)
+- Use SCANFOLDER=$PrefixFolder to change the folder to look for the prefixes in (Like /home/$USER/games).  
+  Keep in mind this folder is expected to have many prefixes so don't use a prefix folder but the parent folder.  
+  For example /home/$USER/games/planet-crafter/pfx/drive-c/ is 3 folders to deep, you want to use /home/$USER/games instead.
+
 
 Keep in mind if you use this you don't want to use the environment variable equivalent  
 eg. remove WEMOD_LOG=$LOG_PATH in front of the steam command if you want to use WeModLog=$LOG_PATH in the config,  
