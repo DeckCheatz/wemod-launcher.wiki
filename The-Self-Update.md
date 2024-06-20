@@ -2,7 +2,7 @@
 This update adds auto updating,
 If you are not above or on this version run:
 ```
-cd home/$USER/wemod-launcher
+cd /home/$USER/wemod-launcher
 git reset --hard origin
 git pull
 sudo chmod -R ug+x .
