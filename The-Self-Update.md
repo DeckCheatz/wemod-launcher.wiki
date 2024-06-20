@@ -1,6 +1,6 @@
 ### Version 1.092 - now
 This update adds auto updating,
-if you are not on this version run:
+If you are not above or on this version run:
 ```
 cd home/$USER/wemod-launcher
 git reset --hard origin
