@@ -8,7 +8,7 @@
   * [[Setup Tutorials]]
     * [[Quick Guide]]
     * [[Full Guide]]  
-    * [[Update the launcher | The Self Update]
+    * [[Update the launcher | The Self Update]]
   * [[Launcher Tutorials]] 
     * [[Edit the Config | Config Usage]]
     * [[Using Environment Variables | Environment Variables]]
