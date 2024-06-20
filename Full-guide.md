@@ -106,6 +106,7 @@
     **IMPORTANT:** If `WeMod` fails to start, go to the Meta Step of Step 3 and try to delete the prefix.  
     In that case, if the launcher asks you if you want to copy, select no.  
     - **NEW**: Use download instead of build, to speed up the process, by not building and go to Step 6.  
+    - **ALSO:** All rundll32.exe errors can safely be ignored (click on `no` here)
 4.  Select `Build` and then `Winetricks` _(this process takes around 25 minutes on a Steam Deck)_.  
     **IMPORTANT:** if you are using `GE-Proton7.55` or earlier, select `wemod-launcher` instead of `winetricks`.
 5.  Once the build is complete, launch the game _(Desktop mode might be needed, if you are on a Steam Deck)_.
