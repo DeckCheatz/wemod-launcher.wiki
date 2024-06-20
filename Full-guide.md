@@ -151,9 +151,9 @@
 - A WeMod Pro subscription is required for controlling cheats using a mobile device
 - **OR** you can do it by sending over the keystrokes to toggle mods with a Keyboard.  
   **Nevertheless**, with the free version of `WeMod`, you can still solely manage toggle settings at `game start`.  
-  Its also possible to switch between the game and WeMod from gaming mode.
-  To do this you will have to have developer mode active.
-  After that you can use the steam button to switch between `WeMod` and the game.     
+  Its also possible to switch between the game and WeMod from gaming mode.  
+  To do this you will have to have developer mode active.  
+  After that you can use the steam button to switch between `WeMod` and the game.
 - If this doesn't work you will have to start the game in desktop mode,  
   so you can use `Alt+Tab` to switch between open windows.  
 - Then just set the cheats you use and start the game in Desktop mode.  
