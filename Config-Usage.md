@@ -17,6 +17,7 @@ In the file `wemod.conf` you can add the following under `[Settings]`
   Keep in mind this folder is expected to have many prefixes so don't use a prefix folder but the parent folder.  
   For example `/home/$USER/games/planet-crafter/pfx/drive-c/` is 3 folders to deep,  
   you want to use `/home/$USER/games` instead.
+- Use **SelfUpdate=False** To block launcher auto updates.
 
 
 Keep in mind if you use this you don't want to use the environment variable equivalent  
