@@ -25,13 +25,9 @@
     it will keep running in the background
 </div>
 
-To update the wemod-launcher run the following
-```
-cd home/$USER/wemod-launcher
-git reset --hard origin
-git pull
-sudo chmod -R ug+x .
-```
+
+The wemod-launcher will automatically update if you installed it using step 5.  
+**But:** This will only work if you have [launcher version 1.092 or older](../The-Self-Update).
 
 
 Optionally: Check out tutorials on how to use specific [WeMod Laucher features](../Launcher-Tutorials)  
