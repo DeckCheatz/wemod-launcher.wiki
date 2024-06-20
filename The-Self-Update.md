@@ -9,6 +9,9 @@ sudo chmod -R ug+x .
 ```
 To update to the newest version
 
+Also added was:
+- Any exit will now use exit_with_message to provide some info on why the program closed
+
 ### Blocking Updates
 If you want to block auto updates you will have to add:
 - SelfUpdate=False , in the config or have to add
