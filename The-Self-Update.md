@@ -9,7 +9,7 @@ sudo chmod -R ug+x .
 ```
 To update to the newest version
 
-Also added was:
+In Addition:
 - Any exit will now use exit_with_message to provide some info on why the program closed
 
 ### Blocking Updates
