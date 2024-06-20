@@ -19,6 +19,8 @@
 *   A WeMod Pro Subscription (Recommended for Steam Deck).  
     **OR** Use a Keyboard to send the key shortcuts to toggle cheats.  
     **OR** Use a Keyboard and Desktop mode to switch the game and WeMod with alt+tab.
+    **OR** Set your mods only on startup
+    **OR** Enable developer mode so you can switch windows in gaming mode
 *   A stable Internet Connection.
 *   **Optional:** If you have access to another PC and wish to control the Steam Deck remotely,  
     consider using **[RustDesk](https://github.com/rustdesk/rustdesk/releases/latest)** for easier setup.  
