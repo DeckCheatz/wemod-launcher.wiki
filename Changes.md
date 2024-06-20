@@ -1,4 +1,5 @@
 ![image](https://github.com/DaniAsh551/wemod-launcher/assets/90400991/dbb4bfce-2f29-45c1-a71b-2adfa8bf370e)
+- 20/6/2024 **|** Now we always display a exit message on any problematic close. 
 - 20/6/2024 **|** Added automatic launcher updates  
 - 18/6/2024 **|** Restructured code into more sensible files  
 - 8/6/2024 **|** Add external launcher support (Like with GE-Wine on Lutris)
