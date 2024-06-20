@@ -47,7 +47,10 @@
 
 ****
 <h3><img src="https://cdn.discordapp.com/emojis/1113579886439833690.webp?size=20&quality=lossless" alt="Heart"/>&nbsp;Step 2: Install Recommended Version of Proton</h3>
-
+ 
+-   **NOTE:** After some testing it seams `Proton` also works.  
+    So you can try to run the launcher with `Proton` and without `GE-Proton`.  
+    Then you can skip this entire step and go to step 3.
 1.  Open `ProtonUp-QT`
 2.  Click on `Add Version` under GE-Proton and select the newest version.  
     **NOTE:** At the time of writing this, any `GE-Proton9` version will work,  
