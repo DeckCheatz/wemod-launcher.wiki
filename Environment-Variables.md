@@ -14,6 +14,7 @@ in that case you can use the following:
   Keep in mind this folder is expected to have many prefixes so don't use a prefix folder but the parent folder.  
   For example `/home/$USER/games/planet-crafter/pfx/drive-c/` is 3 folders to deep,  
   you want to use `/home/$USER/games` instead.
+- `SELF_UPDATE=False` to block launcher auto updates.
 
 ### Example
 If you are using Environment variables your `Launch Options` may look like this:
