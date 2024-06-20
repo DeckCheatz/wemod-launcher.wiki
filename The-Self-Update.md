@@ -8,3 +8,8 @@ git pull
 sudo chmod -R ug+x .
 ```
 To update to the newest version
+
+### Blocking Updates
+If you want to block auto updates you will have to add:
+- SelfUpdate=False , in the config or have to add
+- SELF_UPDATE=False , in front of the wemod run command  
