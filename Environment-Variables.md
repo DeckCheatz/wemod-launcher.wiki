@@ -15,6 +15,7 @@ in that case you can use the following:
   For example `/home/$USER/games/planet-crafter/pfx/drive-c/` is 3 folders to deep,  
   you want to use `/home/$USER/games` instead.
 - `SELF_UPDATE=False` to block launcher auto updates.
+- `TROUBLESHOOT=False` or True to disable / enable the troubleshooter.
 
 ### Example
 If you are using Environment variables your `Launch Options` may look like this:
