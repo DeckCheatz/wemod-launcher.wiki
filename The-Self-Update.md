@@ -13,8 +13,8 @@ In Addition:
 - Any exit will now use exit_with_message to provide some info on why the program closed
 - A simple troubleshooter was added
 - If the game closes to fast it will be send back to the main python script.  
-  Use WaitOnGameclose=int or None in the config to set the timeout to x secs (None means wait forever)  
-  Or Use WAIT_ON_GAMECLOSE=int or None in front of the command
+  Use WaitOnGameclose=int or None in the config to set the timeout to x secs (None means wait forever).  
+  Or use WAIT_ON_GAMECLOSE=int or None in front of the command.
 
 ### Blocking Updates
 If you want to block auto updates you will have to add:
