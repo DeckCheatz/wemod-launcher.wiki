@@ -5,7 +5,7 @@ but there are a few steps you have to follow to make it work.
 
 
 Follow these steps to make it work:
-1. Follow the quick guide to step 6
+1. Follow the [[Quick Guide]] to step 6
 2. Install `Flatseal` to change the settings of the steam flatpak.
 3. Install `flatpak-xdg-utils` so the wemod-laucher can start itself outside of the flatpak
 4. Now change the following settings inside `Flatseal` on the steam flatpak:  
@@ -13,5 +13,5 @@ Follow these steps to make it work:
       Replace **$USER** with your username
    - Enable **Socket:** `D-Bus session bus` 
    - Enable **Socket:** `D-Bus system bus`
-5. Continue to Follow the quick guide from step 7
+5. Continue to Follow the [[Quick Guide]] from step 7
 
