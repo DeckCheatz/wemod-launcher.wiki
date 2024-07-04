@@ -1,4 +1,4 @@
-### Version 1.446 - now 
+### Version 1.446 - now (beta)
 **Right now this is a beta and not added to** `main`**, use the** `test-flatpac` **branch.**  
 This update adds support to use the steam flatpak,  
 but there are a few steps you have to follow to make it work.
