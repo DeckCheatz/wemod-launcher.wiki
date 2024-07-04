@@ -14,6 +14,7 @@
     * [[Using Environment Variables | Environment Variables]]
     * [[Using External Launchers]]
   * [[Features]]
+    * [[Flatpak Update (beta) | Flatpak Update]]
     * [[The Self Update]]
     * [[The Structure Update]]
     * [[External Launcher Update]]
