@@ -2,6 +2,9 @@
 **Keep in mind that using the flatpak is not recommended,  
 use the regular steam version instead** 
   
+Checkout [[Steam Flatpak Usage]],  
+for the newest info on using the the launcher in the steam flatpak
+
 This update adds support to use the steam flatpak,  
 but there are a few steps you have to follow to make it work.
 
