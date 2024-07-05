@@ -1,7 +1,7 @@
 The on the sidebar you can see the features that are in the wemod-laucher,  
 included are also explanations on new features and similar.  
 Jump to:
-* [[Support for the steam Flatpak (beta) - Flatpak Update| Flatpak Update]]
+* [[Support for the steam Flatpak - Flatpak Update| Flatpak Update]]
 * [[Automatic launcher updates - The Self Update | The Self Update]]
 * [[Moving functions into sensible python files - The Structure Update | The Structure Update]]
 * [[Fixing many bugs - The Big Fix Update | The Big Fix Update ]]
