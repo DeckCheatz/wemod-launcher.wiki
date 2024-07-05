@@ -40,8 +40,8 @@
     if you know how to find the Game ID without `Protontricks` you can skip this step.  
     **NOTE:** You can use any alternative approach to install `ProtonUp-QT` that is available in your distro.
 5.  Search for and install `zip` and `unzip` in the store (preinstalled on SteamOS).
-6.  Search for and install `TK` in the store (preinstalled on SteamOS).
-    **WARNING:** This may have a other name on your distro
+6.  Search for and install `TK` in the store (preinstalled on SteamOS).  
+    **WARNING:** This may have a other name on your distro  
     For example on Ubuntu its `python3-tk`  
     Search online for `tkinker on BASEDISTO`,  
     replace BASEDISTO with your basedistro eg. Ubuntu
