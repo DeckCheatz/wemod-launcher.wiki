@@ -13,5 +13,6 @@ Follow these steps to make it work:
       Replace **$USER** with your username
    - Enable **Socket:** `D-Bus session bus` 
    - Enable **Socket:** `D-Bus system bus`
-5. Continue to Follow the [[Quick Guide]] from step 7
+5. Restart Steam
+6. Continue to Follow the [[Quick Guide]] from step 7
 
