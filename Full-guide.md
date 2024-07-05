@@ -96,7 +96,7 @@
 <h3><img src="https://cdn.discordapp.com/emojis/1113579886439833690.webp?size=20&quality=lossless" alt="Heart"/>&nbsp;Step 3.5: Set settings of Steam Flatpak if in use</h3>
 
 - **This is only need if you must use the Steam Flatpak (not recomended),**  
-  **if you are not using the Flatpak skip this step**
+  **if you are NOT using the Flatpak skip this step**
 1. Install `Flatseal` to change the settings of the Steam Flatpak.
 2. Install `flatpak-xdg-utils` so the wemod-laucher can start itself outside of the flatpak
 3. Now change the following settings inside `Flatseal` on the steam flatpak:  
