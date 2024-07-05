@@ -93,6 +93,20 @@
       5.  Delete the folder with the corresponding Game ID.
 
 ****
+<h3><img src="https://cdn.discordapp.com/emojis/1113579886439833690.webp?size=20&quality=lossless" alt="Heart"/>&nbsp;Step 3.5: Set settings of Steam Flatpak if in use</h3>
+
+- **This is only need if you must use the Steam Flatpak (not recomended),**  
+  **if you are not using the Flatpak skip this step**
+1. Install `Flatseal` to change the settings of the Steam Flatpak.
+2. Install `flatpak-xdg-utils` so the wemod-laucher can start itself outside of the flatpak
+3. Now change the following settings inside `Flatseal` on the steam flatpak:  
+   - Add the path `/home/$USER/wemod-launcher` to **Filesystem:** `Other files`  
+      Replace **$USER** with your username
+   - Enable **Socket:** `D-Bus session bus` 
+   - Enable **Socket:** `D-Bus system bus`
+4. Restart Steam
+
+****
 <h3><img src="https://cdn.discordapp.com/emojis/1113579886439833690.webp?size=20&quality=lossless" alt="Heart"/>&nbsp;Step 4: Configure Steam Play Compatibility and Launch Options</h3>
 
 1.  Launch the game and exit after you reach the game's Main Menu.
