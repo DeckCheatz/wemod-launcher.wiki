@@ -13,6 +13,7 @@
     * [[Edit the Config | Config Usage]]
     * [[Using Environment Variables | Environment Variables]]
     * [[Using External Launchers]]
+    * [[Steam Flatpak Usage]]
   * [[Features]]
     * [[Flatpak Update | Flatpak Update]]
     * [[Self Update | The Self Update]]
