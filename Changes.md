@@ -1,5 +1,5 @@
 ![image](https://github.com/DaniAsh551/wemod-launcher/assets/90400991/dbb4bfce-2f29-45c1-a71b-2adfa8bf370e)
-- 5/7/2024 **|** Added Support for the steam flatpac (not recommended)
+- 5/7/2024 **|** Added Support for the steam flatpak (not recommended)
 - 24/6/2024 **|** Added a simple troubleshooter
 - 20/6/2024 **|** Now we always display a exit message on any problematic close. 
 - 20/6/2024 **|** Added automatic launcher updates  
