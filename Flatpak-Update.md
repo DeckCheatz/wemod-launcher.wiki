@@ -18,6 +18,9 @@ Follow these steps to make it work:
       Replace **$USER** with your username
    - Enable **Socket:** `D-Bus session bus` 
    - Enable **Socket:** `D-Bus system bus`
-5. Restart Steam
-6. Continue to Follow the [[Quick Guide]] from step 7
+5. Open a Terminal / Console and run:  
+   `sudo chmod -R ug+rw /home/$USER/.var/app/com.valvesoftware.Steam/.local/share/Steam/steamapps/compatdata`  
+   **Note:** Replace $USER with your username 
+6. Restart Steam
+7. Continue to Follow the [[Quick Guide]] from step 7
 
