@@ -104,7 +104,10 @@
       Replace **$USER** with your username
    - Enable **Socket:** `D-Bus session bus` 
    - Enable **Socket:** `D-Bus system bus`
-4. Restart Steam
+4. Open a Terminal / Console and run:  
+   `sudo chmod -R ug+rw /home/$USER/.var/app/com.valvesoftware.Steam/.local/share/Steam/steamapps/compatdata`  
+   **Note:** Replace $USER with your username
+5. Restart Steam
 
 ****
 <h3><img src="https://cdn.discordapp.com/emojis/1113579886439833690.webp?size=20&quality=lossless" alt="Heart"/>&nbsp;Step 4: Configure Steam Play Compatibility and Launch Options</h3>
