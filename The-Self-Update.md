@@ -1,4 +1,4 @@
-### Version 1.092 - 1.451
+### Version 1.092 - 1.445
 This update adds auto updating,
 If you are not above or on this version run:
 ```
