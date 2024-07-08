@@ -41,9 +41,9 @@
     **NOTE:** You can use any alternative approach to install `ProtonUp-QT` that is available in your distro.
 5.  Search for and install `zip` and `unzip` in the store (preinstalled on SteamOS).
 6.  Search for and install `TK` in the store (preinstalled on SteamOS).  
-    **WARNING:** This may have a other name on your distro  
+    **WARNING:** Tkinter may have a other name on your distro  
     For example on Ubuntu its `python3-tk`  
-    Search online for `tkinker on BASEDISTO`,  
+    Search online for `tkinter on BASEDISTO`,  
     replace BASEDISTO with your basedistro eg. Ubuntu
 7.  Search for and install `python` in the store (preinstalled on SteamOS).
 8.  Search for and install `python-venv` or whatever is is named on your distro, from the store (preinstalled on SteamOS).
