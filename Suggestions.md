@@ -11,4 +11,4 @@ and you are very welcome to report your findings/suggestions.
 We welcome any ideas, suggestions, or feedback you may have.<br>
 Please feel free to share them on GitHub,<br>
 as we strive to ensure this guide continues to provide the best possible assistance to our users.<br>
-Your input is valuable in making this guide a valuable resource.</div>     
+Your input is valuable in making these guides a valuable resource.</div>     
