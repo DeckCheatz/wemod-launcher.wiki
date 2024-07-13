@@ -22,3 +22,8 @@ Here is the main flow that is followed:
     [[Docs: The BAT Start File]].
 14. We run the bat with the wine tool (proton in steam) and send in the game and the game args in.
 15. The bat starts the game that is send in as well as wemod.
+16. At this point the bat finished executing.
+17. All we do now is bring up a simple troubleshooter,  
+    that can do common things, 
+    that help to fix the problem that wemod is not getting started.
+18. After the troubleshooter is done we exit the wemod-launcher script.
