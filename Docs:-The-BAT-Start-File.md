@@ -14,3 +14,6 @@ All it is doing is the following:
 6. If not we kill the wemod.exe pid.  
    Otherwise we print the game closed to fast  
    and wait for any key to be pressed before we close wemod.
+7. The bat closes and the main python script can continue,  
+   info for that is also here:  
+   [[Docs: The Main Flow]]
