@@ -30,7 +30,7 @@ Lets look at all this:
    So we copy the working prefix to the new game prefix.  
    At this point we are also done with the prefix.  
    the `.wemod_installer` was also copied over after all.  
-   So we contiune right here:
+   So we contiune right here:  
    [[Docs: Download EXE and Sync Data]]
 7. But if we do not find anything we have 2 options:
    - Download a wemod ready prefix i have uploaded on github.
