@@ -28,5 +28,5 @@
     * [[Account Sync Update]]
     * [[Game Copy Update]]
   * [[Dev documentation]]
-    * [[]]
+    * [[Main Flow | Doks ‐ The Main Flow]]
     * [[Launcher Installs Wemod | Doks - The Launcher Installs Wemod]]
