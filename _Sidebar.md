@@ -27,4 +27,5 @@
     * [[Prefix Download Update]]
     * [[Account Sync Update]]
     * [[Game Copy Update]]
+  * [[Dev documentation]]
 
