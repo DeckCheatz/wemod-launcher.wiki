@@ -4,6 +4,7 @@
     * [[Support]]
     * [[Suggestions]]
     * [[Potential Features]]
+    * [[Changelog | Changes]]
     * [[Credits and Additional]]
   * [[Setup Tutorials]]
     * [[Quick Guide]]
@@ -26,4 +27,4 @@
     * [[Prefix Download Update]]
     * [[Account Sync Update]]
     * [[Game Copy Update]]
-  * [[Changelog | Changes]]
+
