@@ -28,4 +28,5 @@
     * [[Account Sync Update]]
     * [[Game Copy Update]]
   * [[Dev documentation]]
-
+    * [[]]
+    * [[Launcher Installs Wemod | Doks - The Launcher Installs Wemod]]
