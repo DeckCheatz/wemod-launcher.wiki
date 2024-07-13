@@ -18,7 +18,7 @@ Here is the main flow of the script:
     so we can detect if the game has closed to fast.  
     This is then used in the bat file (docs on next line).
 13. We change the args to run the bat instead of the game and add the game exe behind the bat.  
-    So its send to the bat as a argument. The info on the bat file is here:  
+    So the game exe path is send to the bat as a argument. The info on the bat file is here:  
     [[Docs: The BAT Start File]].
 14. We run the bat with the wine tool (proton in steam) and send in the game and the game args in.
 15. The bat starts the game that is send in as well as wemod.
