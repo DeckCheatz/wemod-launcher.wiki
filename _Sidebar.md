@@ -30,5 +30,6 @@
   * [[Dev documentation]]
     * [[Main Flow | Docs: The Main Flow]]
     * [[Launcher Installs Wemod | Docs: The Launcher Installs Wemod]]
-    * [[BAT Start File | Docs: The BAT Start File]]
     * [[Download EXE and Sync Data | Docs: Download EXE and Sync Data]]
+    * [[BAT Start File | Docs: The BAT Start File]]
+
