@@ -1,6 +1,6 @@
 The main flow is a simple part of the wemod-launcher.  
 The wemod-launcher is in its core is just a fancy argument parser.  
-Here is the main flow that is followed:
+Here is the main flow of the script:
 1. The script makes a python venv.
 2. It checks for updates.
 3. It checks if running inside a flatpak.
