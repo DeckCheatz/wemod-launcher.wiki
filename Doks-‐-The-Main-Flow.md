@@ -14,7 +14,7 @@ Here is the main flow that is followed:
 11. We make shure that the prefix is set up, that is probably the most complex task,  
     its not relevant after wemod is installed.  
     The explanation of that is here [[Doks - The Launcher Installs Wemod]].
-12. We change the args to run the bat instead of the game and add the game exe behind the bat.
+12. We change the args to run the bat instead of the game and add the game exe behind the bat.  
     So its send to the bat as a argument.  
     The info on the bat file is here [[Doks - The BAT Start File]].
 13. We run the bat with the wine tool (proton in steam) and send in the game and the game args in.
