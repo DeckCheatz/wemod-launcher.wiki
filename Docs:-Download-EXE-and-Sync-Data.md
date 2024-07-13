@@ -18,4 +18,4 @@ So:
    Of course the dependency's are not part of this the are handled in:  
    [[Docs: The Launcher Installs Wemod]]
 8. After that we are done with the setup and can return to:  
-   [[Docs: The Launcher Installs Wemod]]
+   [[Docs: The Main Flow]]
