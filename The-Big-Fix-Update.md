@@ -15,7 +15,7 @@ There are some thins that have happened in this update:
   it will then use the most reasonable option on timeout.
 - The code will sync from dev to main and back automatically now.
 - The run function is now more streamline and  
-  will work for game-paths whit spaces now   
+  will work for game-paths with spaces now   
 
 Generally a stability update and  
 this might get expanded to include more recent fixes  
