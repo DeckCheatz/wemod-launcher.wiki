@@ -17,5 +17,4 @@ There are some thins that have happened in this update:
 - The run function is now more streamline and  
   will work for game-paths with spaces now   
 
-Generally a stability update and  
-this might get expanded to include more recent fixes  
+Generally a stability update
