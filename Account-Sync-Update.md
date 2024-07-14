@@ -1,1 +1,2 @@
-Added automatic code to sync the WeMod folder so you don't have to login all the time.
+Added automatic code to sync the WeMod folder so you don't have to login all the time.  
+This works by having one wemod_data folder in the script dir that gets syslinked to the game wemod_data folders.
