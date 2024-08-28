@@ -16,6 +16,7 @@
     * [[Using External Launchers]]
     * [[Steam Flatpak Usage]]
     * [[Using Steam Tinker Launch]]
+    * [[Using the Heroic Launcher]]
   * [[Features]]
     * [[Flatpak Update | Flatpak Update]]
     * [[Self Update | The Self Update]]
