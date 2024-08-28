@@ -15,6 +15,7 @@
     * [[Using Environment Variables | Environment Variables]]
     * [[Using External Launchers]]
     * [[Steam Flatpak Usage]]
+    * [[Using Steam Tinker Launch]]
   * [[Features]]
     * [[Flatpak Update | Flatpak Update]]
     * [[Self Update | The Self Update]]
