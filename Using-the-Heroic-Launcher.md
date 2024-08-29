@@ -1,5 +1,5 @@
-Since the heroic wont support a `command prefix` like [Lutris](https://github.com/DaniAsh551/wemod-launcher/wiki/Using-External-Launchers) is doing.  
-So you will need to manually install for your game.
+Since the heroic wont support a `command prefix` like [Lutris](https://github.com/DaniAsh551/wemod-launcher/wiki/Using-External-Launchers) is doing,  
+You will need to manually install it for your game.
 
 Firstly follow the [Quick Guide to step 6](https://github.com/DaniAsh551/wemod-launcher/wiki/Quick-Guide).  
 After thar you will need to find the game prefix.  
