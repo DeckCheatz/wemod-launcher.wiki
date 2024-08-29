@@ -21,7 +21,10 @@ If it says it `likely works` skip the next entry.
 Select download.  
 Select Yes/Ok until no more windows appear.  
 All rundll32.exe errors can safely be ignored (click on no here).  
-WeMod will start as well as 3 cmd windows.  
+WeMod will start as well as 3 cmd windows.
+Close all of the opened windows.
+WeMod will go into the system tray after you close it.
+So right click on the WeMod symbol in the system tray and click exit.  
 
 After that go to game settings and open the `ADVANCED` tab.  
 Next click on the folder icon on the left of the `Select EXE` box,  
