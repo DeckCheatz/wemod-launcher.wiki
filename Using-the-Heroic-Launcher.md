@@ -27,7 +27,7 @@ WeMod will go into the system tray after you close it.
 So right click on the WeMod symbol in the system tray and click exit.  
 
 After that go to game settings and open the `ADVANCED` tab.  
-Next click on the folder icon on the left of the `Select EXE` box,  
+Next click on the `folder icon` on the left of the `Select EXE` box,  
 that is under the text `Select an alternative EXE to run`.  
 Then this will open the game path, so copy the path the game exe.  
 
