@@ -21,6 +21,7 @@
     * [[WeMod 32 bit error]]
     * [[WeMod Freezes SteamOS]]
     * [[WeMod blocks button inputs]]
+    * [[Building is not working]]
   * [[Features]]
     * [[Flatpak Update | Flatpak Update]]
     * [[Self Update | The Self Update]]
