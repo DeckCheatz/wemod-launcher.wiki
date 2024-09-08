@@ -17,6 +17,8 @@
     * [[Steam Flatpak Usage]]
     * [[Using Steam Tinker Launch]]
     * [[Using the Heroic Launcher]]
+  * [[Help Pages]]
+    * [[WeMod 32 bit error]]
   * [[Features]]
     * [[Flatpak Update | Flatpak Update]]
     * [[Self Update | The Self Update]]
