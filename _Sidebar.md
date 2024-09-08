@@ -19,6 +19,7 @@
     * [[Using the Heroic Launcher]]
   * [[Help Pages]]
     * [[WeMod 32 bit error]]
+    * [[WeMod Freezes SteamOS]]
   * [[Features]]
     * [[Flatpak Update | Flatpak Update]]
     * [[Self Update | The Self Update]]
