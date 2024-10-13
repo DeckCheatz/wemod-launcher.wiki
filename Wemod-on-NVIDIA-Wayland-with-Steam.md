@@ -8,6 +8,7 @@ Users have reported issues running the WeMod launcher on systems using NVIDIA gr
 
 - The WeMod launcher may fail to launch or operate correctly when running on Wayland.
 - Users may experience crashes or freezing when attempting to use the launcher in this environment.
+- Or it may just take a lot of time to load Wemod on Wayland.
 
 ## Possible Causes
 
@@ -19,7 +20,7 @@ The issues are primarily attributed to the interaction between the following com
 
 ## Current Status
 
-After thorough investigation, no viable solution has been discovered for the compatibility issues stemming from the combination of Wine, NVIDIA, and Steam. The only potential workaround, if other methods fail, is to utilize **X11** or **XWayland**. 
+After thorough investigation, no viable solution has been discovered for the compatibility issues stemming from the combination of Wine, NVIDIA, and Steam. The only potential workaround, if other methods fail, is to utilize **X11** or **XWayland** (Or try to wait). 
 
 As the root cause of the issue is related to NVIDIA drivers, Wayland, and Steam's interaction, we are closing this issue. Unfortunately, it cannot be resolved by the WeMod launcher due to the underlying complexities with these components.
 
@@ -35,6 +36,9 @@ If you encounter issues while using the WeMod launcher on NVIDIA with Wayland, c
 
 3. **Launch Options:**
    - Experiment with different launch options in Steam to see if any adjustments improve compatibility with the WeMod launcher.
+
+4. **Waiting:**
+   - Waiting for a longer time for Wemod to load may work, as it has been reported that Wemod is very slow in combination with Wayland.
 
 ## Conclusion
 
