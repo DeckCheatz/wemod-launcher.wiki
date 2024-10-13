@@ -22,6 +22,7 @@
     * [[WeMod Freezes SteamOS]]
     * [[WeMod blocks button inputs]]
     * [[Wemod building is not working]]
+    * [[Wemod on NVIDIA Wayland with Steam]]
   * [[Features]]
     * [[Flatpak Update | Flatpak Update]]
     * [[Self Update | The Self Update]]
