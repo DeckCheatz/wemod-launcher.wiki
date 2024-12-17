@@ -3,7 +3,7 @@ You will need to manually install it for your game.
 
 Firstly follow the [Quick Guide to step 6](https://github.com/DaniAsh551/wemod-launcher/wiki/Quick-Guide).  
 After thar you will need to find the game prefix.  
-To do that i heroic click on the game you like to run with wemod  
+To do that in heroic click on the game you like to run with wemod  
 and open the game settings.  
 Next click on the tab `WINE`.  
 Next copy the `WinePrefix folder` entry.  
