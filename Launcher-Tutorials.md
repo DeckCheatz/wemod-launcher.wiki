@@ -5,4 +5,4 @@ Jump to:
 * [[Using External Launchers]]
 * [[Steam Flatpak Usage]]
 * [[Using Steam Tinker Launch]]
-* [[Use with Heroic | Using the Heroic Launcher]]
+* [[Using the Heroic Launcher]]
