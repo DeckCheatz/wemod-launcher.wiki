@@ -3,4 +3,5 @@ Jump to:
 * [[Edit the Config | Config Usage]]  
 * [[Using Environment variables | Environment variables]]
 * [[Using External Launchers]]
+* [[Steam Flatpak Usage]]
 * [[Using Steam Tinker Launch]]
