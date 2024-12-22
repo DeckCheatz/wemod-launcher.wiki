@@ -1,38 +1,47 @@
 ## Quick Guide
-<div><img src="https://cdn.discordapp.com/emojis/1049837871772729354.gif?size=20&quality=lossless" alt="Alert"/>&nbsp;<b> This guide only includes the most relevant info and might not be enough to run WeMod,</b>
-<div> &nbsp; &nbsp; &nbsp; &nbsp; if so check out the <a href="../Full-Guide">Full Guide</a> <b>OR</b> the <a href="https://youtu.be/5UlVCZvIl1E">video tutorial by Marvin1099</a>
-  
-1. First `Python venv` and `TK` need to be installed  
-   TK / Tkinter may have a other name in your repos  
-   Search the internet for `install Tkinter for YOURDISTRO` (eg. Ubuntu)
-2. Also Search for and install `ProtonUp-QT` in the store.
-3. Download the latest `GE-Proton` in `ProtonUp-QT`  
-   **NOTE:** After some testing it seams `Proton` also works  
-   So you can try to run the launcher with `Proton` and without `GE-Proton`
-4. Restart Steam/SteamOS
-5. Run `git clone https://github.com/DaniAsh551/wemod-launcher.git` in the Konsole/Terminal
-6. Run `sudo chmod -R ug+x /home/$USER/wemod-launcher` in the Konsole/Terminal
-7. In the WeMod chosen game, open the steam game settings  
-   and in the `Compatibility` tab change the proton version to the downloaded one.
-8. Also add the command `/home/$USER/wemod-launcher/wemod %command%`,  
-   in the steam game settings under `Launch Options`
-9. Start the game
-10. Select no to the copy prefix question if it says it `might work`  
-   If it says it `likely works` go to 12.
-11. Select download
-12. Select Yes/Ok until no more windows appear  
-    All rundll32.exe errors can safely be ignored (click on `no` here)
-13. WeMod will start with the game
-14. Login and click play in WeMod for chosen game   
-15. Set Mods and Switch to game or close the WeMod window,  
-    it will keep running in the background
-</div>
+![Alert](https://cdn.discordapp.com/emojis/1049837871772729354.gif?size=20&quality=lossless) **This guide only includes the most relevant info and might not be enough to run WeMod;**  
+in which case, check out the [Full Guide](https://github.com/DeckCheatz/wemod-launcher/wiki/Full-Guide) **OR** the [video tutorial by Marvin1099](https://youtu.be/5UlVCZvIl1E).
 
+- **Optional:** If you have access to another PC and wish to control the Steam Deck remotely,  
+consider using **[RustDesk](https://github.com/rustdesk/rustdesk/releases/latest)** for easier setup (the `.flatpak` is easiest).
 
-The wemod-launcher will automatically update if you installed it using step 5.  
-**But:** This will only work if you have [launcher version 1.092 or older](../The-Self-Update).
+- **Info:** The Proposal to change the License of the wemod launcher from MIT to AGLP3  
+  was accepted by contributions and voters [(info here)](https://github.com/DeckCheatz/wemod-launcher/discussions/131) 
+  and was integrated into the project on 1st December 2024.
 
+1. Python `virtualenv` (or `venv`) and `Tk` need to be installed.  
+	`venv` should already be integrated in your `python3` installation.
+	Tk / Tkinter may be under a different name in your distribution's repos.  
+	If none of the below options work (or your distro is missing), search on the internet for `install Tkinter for YOURDISTRO`.
+	- Ubuntu/Debian: `sudo apt install python3-tk`
+	- Arch Linux: `sudo pacman -S tk`.
+	- Fedora: `sudo dnf install python3-tkinter`
+2. Install GE-Proton, which is necessary to run the game and WeMod with. Using Valve's own Proton seems to work, but using GE-Proton is recommended:  
+	1. Search for and install `ProtonUp-QT` via your distro's software center. If using Flatpak, command is: `flatpak install net.davidotek.pupgui2`.
+	2. Download the latest GE-Proton in `ProtonUp-QT`  
+3. Restart Steam/SteamOS.
+4. In a terminal session (Konsole if using KDE Plasma):
+	1. Change directory to a location of your choosing, then run `git clone https://github.com/DaniAsh551/wemod-launcher`.  
+	Make note of the directory obtained with `readlink -f wemod-launcher` (which will be labeled `{path/to/wemod-launcher}` for the rest of this guide).
+	2. Run `chmod -R ug+x wemod-launcher`.  
+	**NOTE:** To use this tool with the Flatpak version of Steam (not recomended), continue [here](https://github.com/DeckCheatz/wemod-launcher/wiki/Steam-Flatpak-Usage).
+5. In your Steam Library, open the game settings with which to run WeMod with. Make sure you ran the game once before doing this!
+	1. In the `Compatibility` tab, change the Proton version to the one picked in Step 2, or otherwise to the latest numbered Proton (e.g. Proton-9.0).
+	2. Under `Launch Options`, input `{path/to/wemod-launcher}/wemod %command%`.
+6. Start the game.
+7. Select "no" to the copy prefix question if it appears and says `might work`.  
+   If it mentions `likely works` go to 9 (accept all).
+8. Select download.
+9. Select Yes/Ok until no more windows appear.  
+    All rundll32.exe errors can safely be ignored (by clicking `no`).  
+	WeMod should start with the game.
+10. (Only done once): Login to your WeMod account.
+11. Select the game you're running from the library, then click the Play to start the WeMod engine.   
+12. You may now set or switch mods. Closing the WeMod window will keep it running in the background.
 
-Optionally: Check out tutorials on how to use specific [WeMod Laucher features](../Launcher-Tutorials)  
-Like: Check how to [Use External Launchers](../Using-External-Launchers) (Use The WeMod Launcher outside of Steam)  
-OR: Check out how to [Edit The Config](../Config-Usage)
+wemod-launcher will automatically update if you installed it using step 5.  
+**But**: This will only work if you have [launcher version 1.092 or older](https://github.com/DeckCheatz/wemod-launcher/wiki/The-Self-Update).
+
+**Optionally**: Check out tutorials on how to use specific [WeMod Laucher features](https://github.com/DeckCheatz/wemod-launcher/wiki/Launcher-Tutorials)  
+**Like**: Check how to [Use External Launchers](https://github.com/DeckCheatz/wemod-launcher/wiki/Using-External-Launchers) (Use The WeMod Launcher outside of Steam)  
+**OR**: Check out how to [Edit The Config](https://github.com/DeckCheatz/wemod-launcher/wiki/Config-Usage)
