@@ -23,7 +23,7 @@
     * [[WeMod blocks button inputs]]
     * [[Wemod building is not working]]
     * [[On NVIDIA Wayland with Steam | Wemod on NVIDIA Wayland with Steam]]
-    * [[CrRendererMain consumes all of the memory | Workaround for CrRendererMain consumes all of the memory and crashes host]]
+    * [[CrRendererMain crashes host | Workaround for CrRendererMain crashes host]]
   * [[Features]]
     * [[Flatpak Update | Flatpak Update]]
     * [[Self Update | The Self Update]]
