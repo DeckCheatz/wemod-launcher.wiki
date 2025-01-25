@@ -19,7 +19,7 @@ In the file `wemod.conf` you can add the following under `[Settings]`
   you want to use `/home/$USER/games` instead.
 - Use **SelfUpdate = False** To block launcher auto updates.
 - Use **Troubleshoot = False** or True to disable / enable the troubleshooter.
-- Use **NO_EXE=true** to help when wemod-launcher gives a "Game Missing" error due to some 3rd party launchers being involved (i.e. EA app)
+- Use **NOEXE=true** to help when wemod-launcher gives a "Game Missing" error due to some 3rd party launchers being involved (i.e. EA app)
 
 
 Keep in mind if you use this you don't want to use the environment variable equivalent  
