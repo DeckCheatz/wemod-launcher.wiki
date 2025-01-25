@@ -16,6 +16,7 @@ in that case you can use the following:
   you want to use `/home/$USER/games` instead.
 - `SELF_UPDATE=False` to block launcher auto updates.
 - `TROUBLESHOOT=False` or True to disable / enable the troubleshooter.
+- `NO_EXE=True` to help when wemod-launcher gives a "Game Missing" error due to some 3rd party launchers being involved (i.e. EA app)
 
 ### Example
 If you are using Environment variables your `Launch Options` may look like this:
