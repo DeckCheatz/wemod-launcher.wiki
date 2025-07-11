@@ -17,6 +17,8 @@ in that case you can use the following:
 - `SELF_UPDATE=False` to block launcher auto updates.
 - `TROUBLESHOOT=False` or True to disable / enable the troubleshooter.
 - `NO_EXE=True` to help when wemod-launcher gives a "Game Missing" error due to some 3rd party launchers being involved (i.e. EA app)
+- `GAME_FRONT='["cmd", "/c", "exit"]'` set this to any list command to add in front of the game.  
+  The list `'["cmd", "/c", "exit"]'` (here used as example) will basically skip the game start.
 
 ### Example
 If you are using Environment variables your `Launch Options` may look like this:
