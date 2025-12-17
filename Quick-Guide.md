@@ -16,6 +16,7 @@ consider using **[RustDesk](https://github.com/rustdesk/rustdesk/releases/latest
 	- Ubuntu/Debian: `sudo apt install python3-tk`
 	- Arch Linux: `sudo pacman -S tk`.
 	- Fedora: `sudo dnf install python3-tkinter`
+	- openSUSE Tumbleweed: `sudo zypper in python313` THEN `sudo zypper install python3-tk`
 3. Install GE-Proton, which is necessary to run the game and WeMod with. Using Valve's own Proton seems to work, but using GE-Proton is recommended:  
 	1. Search for and install `ProtonUp-QT` via your distro's software center. If using Flatpak, command is: `flatpak install net.davidotek.pupgui2`.
 	2. Download the latest GE-Proton in `ProtonUp-QT`  
