@@ -10,7 +10,7 @@ Next copy the `WinePrefix folder` entry.
 Then open the terminal, paste this command,  
 replace $YOUR-WINE-PREFIX-FOLDER-HERE with the `WinePrefix folder` and run the edited command:
 ```
-WINEPREFIX=$YOUR-WINE-PREFIX-FOLDER-HERE WINE=$(whereis wine | awk '{print $2}') /home/$USER/Apps/Games/wemod-launcher/wemod $(whereis wine | awk '{print $2}') /home/$USER/Apps/Games/wemod-launcher/wemod.bat
+WINEPREFIX=$YOUR-WINE-PREFIX-FOLDER-HERE WINE=$(whereis wine | awk '{print $2}') /home/$USER/wemod-launcher/wemod $(whereis wine | awk '{print $2}') /home/$USER/wemod-launcher/wemod.bat
 ```
 Keep in mind that the paths `/home/$USER/Apps/Games/wemod-launcher/wemod`  
 and `/home/$USER/Apps/Games/wemod-launcher/wemod.bat`  
