@@ -10,12 +10,13 @@ The main flow is simple — the launcher is essentially a fancy argument parser.
 
 - Run root checks and resolve any pending updates
 - Migration manager checks the schema version in `~/.local/share/wand/metadata.json` and runs pending migrations if needed
+- Initialize the **SettingsManager** — a unified interface over CLI args, environment variables, config files, and XDG paths. Everything reads settings from here.
 - Detect the user interface — PyQt6 by default, CLI if `--cli` or `--no-prompt` flags are set
 - Enter the main execution block
 
 ### Argument Parsing
 
-- Enter the engine which collects all args
+- The ArgManager (part of SettingsManager) wraps `sys.argv` once
 - Analyze the arguments for wine/proton to find the target game
 
 ### Download the App
@@ -34,6 +35,10 @@ The main flow is simple — the launcher is essentially a fancy argument parser.
 - See [Syncing App Data](#syncing-app-data) for details
 
 ### Monitor Launch
+
+> The monitor process will live in a separate repository — it's a standalone
+> binary that communicates via TCP/JSON. The launcher only needs to launch it
+> and read its exit code.
 
 - Replace the command to run the monitor instead of the game
 - Pass the game exe path to the monitor via IPC as JSON
