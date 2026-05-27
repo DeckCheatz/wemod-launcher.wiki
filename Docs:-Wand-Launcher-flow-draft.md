@@ -1,5 +1,3 @@
-# wand-launcher flowchart draft
-
 ## The Main Flow
 
 The main flow is simple — the launcher is essentially a fancy argument parser. Here's what happens:
