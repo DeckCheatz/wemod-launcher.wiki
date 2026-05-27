@@ -1,3 +1,7 @@
+> All paths in this doc use their default locations.  
+> If the corresponding XDG environment variable is set (`XDG_DATA_HOME`, `XDG_CONFIG_HOME`, `XDG_CACHE_HOME`),  
+> the paths resolve accordingly.
+
 ## The Main Flow
 
 The main flow is simple — the launcher is essentially a fancy argument parser. Here's what happens:
@@ -5,7 +9,7 @@ The main flow is simple — the launcher is essentially a fancy argument parser.
 ### Bootstrap
 
 - Run root checks and resolve any pending updates
-- Migration manager checks if the config/database schema is behind the expected version and runs pending migrations if needed
+- Migration manager checks the schema version in `~/.local/share/wand/metadata.json` and runs pending migrations if needed
 - Detect the user interface — PyQt6 by default, CLI if `--cli` or `--no-prompt` flags are set
 - Enter the main execution block
 
@@ -39,6 +43,7 @@ The main flow is simple — the launcher is essentially a fancy argument parser.
 ### Troubleshooter
 
 - Bring up a simple troubleshooter if wand didn't start
+- All logs go to `~/.cache/wand/` (log level can be increased for debugging)
 - Offers options like redownloading the prefix, redownloading wand, or deleting the prefix to start fresh
 - By default this is a PyQt6 GUI with progress bars, buttons, and dialogs
 - With `--cli` it falls back to text-based prompts and line-overwrite progress
@@ -48,7 +53,7 @@ The main flow is simple — the launcher is essentially a fancy argument parser.
 
 ## Download the App
 
-Before the prefix is configured, the app exe needs to be in place.
+Before the prefix is configured, the app exe needs to be in place. Downloads and temporary caches go to `~/.cache/wand/`.
 
 ### Installing the App
 
@@ -60,7 +65,7 @@ Before the prefix is configured, the app exe needs to be in place.
 
 ## The Launcher Installs Wand
 
-Once the app is downloaded, wand needs to be set up in the wine prefix. This is the most complex part:
+Once the app is downloaded, wand needs to be set up in the wine prefix. Config files live in `~/.config/wand/`, and updates and persistent storage use `~/.local/share/wand/`. This is the most complex part:
 
 - Download wand itself
 - Copy working prefixes for wand to run
@@ -106,15 +111,7 @@ If no existing prefix is found, two options remain:
 
 ## Syncing App Data
 
-After the prefix is set up, the app data needs to be linked to the shared storage.
-
-All persistent data follows XDG standards:
-
-| Directory | Purpose |
-|---|---|
-| `~/.local/share/wand/` | App data, binaries, prefix database |
-| `~/.config/wand/` | Config files |
-| `~/.cache/wand/` | Downloads and temporary caches |
+After the prefix is set up, the app data needs to be linked to the shared storage at `~/.local/share/wand/`.
 
 ### Syncing App Data
 
