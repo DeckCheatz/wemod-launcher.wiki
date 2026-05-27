@@ -25,8 +25,8 @@ The main flow is simple — the launcher is essentially a fancy argument parser.
 
 ### Prefix Setup
 
-- Make sure the prefix is set up (most complex task, irrelevant after wand is installed)
-- See [The Launcher Installs Wand](#the-launcher-installs-wand) for details
+- Make sure the prefix is set up (most complex task, irrelevant after the wand prefix is installed)
+- See [Prefix Setup](#prefix-setup) for details
 
 ### Syncing App Data
 
@@ -53,28 +53,25 @@ The main flow is simple — the launcher is essentially a fancy argument parser.
 
 ## Download the App
 
-Before the prefix is configured, the app exe needs to be in place. Downloads and temporary caches go to `~/.cache/wand/`.
+To use wand the app exe needs to be in place. Downloads and temporary caches go to `~/.cache/wand/`.
 
 ### Installing the App
 
 - Check if the app exe exists
-- If not, run the setup — downloads and extracts the app
+- If not, run the setup — downloads and extracts the app to `~/.local/share/wand/bin/` so all prefixes can use it
 - The exe contains all app files (dependencies are handled separately during prefix setup)
 
 ---
 
-## The Launcher Installs Wand
+## Prefix Setup
 
 Once the app is downloaded, wand needs to be set up in the wine prefix. Config files live in `~/.config/wand/`, and updates and persistent storage use `~/.local/share/wand/`. This is the most complex part:
 
-- Download wand itself
-- Copy working prefixes for wand to run
-- Build the prefix for wand to run (grabs winetricks if needed)
-- Download the prefix for wand to run (closest online version matching the active proton version)
-- Sync wand data (login data, etc.)
-- Zip a prefix for upload
-
 ### Checking the Prefix
+
+- Normalize prefix: move files from `pfx/` to `.` and delete `pfx`
+- Normalize user: move from `drive_c/users/steamuser/` to `drive_c/users/$USER/` and delete `steamuser`
+- Add symlinks: `pfx` → `.`, and in folder `drive_c/users/`; `steamuser` → `$USER`
 
 - Check if the prefix already has wand installed
 - Look for `.wand_installer` in the same folder as `drive_c`
@@ -82,30 +79,21 @@ Once the app is downloaded, wand needs to be set up in the wine prefix. Config f
 
 ### Scanning for Existing Prefixes
 
-- If `.wand_installer` is missing, scan the entire parent directory of the base folder
-- Look for a sibling prefix that has the `.wand_installer` file
-- If found: copy the working prefix to the new game prefix (`.wand_installer` comes along)
-- Return to [The Main Flow](#the-main-flow)
-- Scan results (valid prefixes, proton versions, game names) are stored in `~/.local/share/wand/prefixes.json`
-- Future launches skip the scan and just validate registered paths
-- Missing prefixes are marked but kept until explicitly cleaned
+If `.wand_installer` is missing, scan the parent directory for a sibling prefix that has it:
 
-### Downloading or Building
+1. Scan all sibling prefixes for `.wand_installer`, store results in `~/.local/share/wand/prefixes.json` and remove stale entries
+2. Look up the best matching prefix in the database
 
-If no existing prefix is found, two options remain:
+Ask the user what to do (three options depend on how many valid prefixes exist):
 
-#### Download
+- **Closest match** — copy the best matching prefix (only if one or more valid prefixes exist)
+- **Download** — grab a wand-ready prefix from GitHub, unpack it (cached in `~/.cache/wand/`)
+- **Second Closest Match** — auto-pick the next best prefix (only if exactly 2 valid prefixes exist)
+- **List all** — pick from all valid prefixes (only if 3+ valid prefixes exist)
+- **Build** - Download winetricks, run `winetricks -q sdl cjkfonts vkd3d dxvk2030 dotnet48` and add `.wand_installer` next to `system.reg`
+- **Exit** — cancel
 
-- Download a wand-ready prefix from GitHub
-- Unpack it into the game — `.wand_installer` is included
-- Return to [The Main Flow](#the-main-flow)
-
-#### Building from Scratch
-
-- Install winetricks
-- Run `winetricks -q sdl cjkfonts vkd3d dxvk2030 dotnet48` to install wand's dependencies
-- Add `.wand_installer` to mark wand as installed
-- Return to [The Main Flow](#the-main-flow)
+Return to [The Main Flow](#the-main-flow) after completion.
 
 ---
 
@@ -113,11 +101,9 @@ If no existing prefix is found, two options remain:
 
 After the prefix is set up, the app data needs to be linked to the shared storage at `~/.local/share/wand/`.
 
-### Syncing App Data
-
-- Copy the app data folder to `~/.local/share/wand/wand_login/`
+- Copy the app data folder to `~/.local/share/wand/login/`
 - If it doesn't exist, create an empty folder there
-- Symlink the app's data folder inside the prefix to that central `wand_login` folder
+- Symlink the app's data folder inside the prefix to that central `login` folder
 - Now all games share the same app data — synced by design
 
 ### Packaging a Prefix
