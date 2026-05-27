@@ -39,6 +39,7 @@ The main flow is simple — the launcher is essentially a fancy argument parser.
 - Pass the game exe path to the monitor via IPC as JSON
 - Run the monitor with the wine tool (proton in steam) which receives the game args
 - The monitor starts both the game and wand, then exits
+- See [The Monitor Start File](#the-monitor-start-file) for details
 
 ### Troubleshooter
 
